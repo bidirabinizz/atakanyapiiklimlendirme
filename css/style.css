@@ -1,0 +1,335 @@
+/* Sıcak yuvanız için güvenli doğalgaz çözümleri font*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* Doğalgaz tesisatı kombi montajı ve iklimlendirme hizmetlerinde profesyonel ekip font*/
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+/* Bizi arayın butonu hero font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,600;1,14..32,600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+        padding-top: calc(33px + 70px); /* top-bar yüksekliği + header yüksekliği */
+
+}
+
+
+/* Divider */
+.divider {
+    width: 1px;
+    background-color: rgba(255, 255, 255, 0.1);
+    margin: 0 15px;
+    align-self: stretch;
+    margin-top: -14px;  /* üst padding kadar yukarı çıkar */
+    margin-bottom: -14px; /* alt padding kadar aşağı uzat */
+}
+
+.top-bar {
+    background: #141414;
+    color: #fff;
+    font-size: 14px;
+    padding: 14px 0; 
+    transition: all 0.3s ease;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.top-bar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap; /* Tek satırda kalsın */
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+    gap: 10px; /* Arada boşluk */
+}
+.top-left p,
+.top-right p {
+    margin: 0;
+    display: inline-block; /* block yerine inline-block */
+    line-height: 1; /* yazı boyuna göre hizalanır */
+      font-family: "Arimo", sans-serif;
+      font-weight: 400;
+      font-style: normal;
+    font-size: 0.87rem;
+}
+.top-left, .top-right {
+    display: flex;
+    align-items: center;
+    white-space: nowrap; /* Yazıların alt satıra geçmesini engeller */
+    color: #8d8d8d;
+    
+    
+}
+.top-left i{
+    color: #c2c2c2;
+    
+}
+
+.top-left i, .top-right i {
+    margin-right: 5px;
+}
+.site-header {
+    background: #fff;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+    position: fixed;
+    top: 36px !important;
+    left: 0;
+    right: 0;
+    z-index: 999;
+    transition: all 0.3s ease;
+}
+
+.site-header.on-scroll {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 12px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+
+/* KARTLAR */
+.card {
+    border: none;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+footer {
+    background: #222;
+}
+
+/* NAVBAR GENEL */
+.navbar-nav .nav-link {
+    font-weight: 500;
+}
+
+.btn-danger {
+    border-radius: 30px;
+    padding: 8px 20px;
+}
+
+.site-header {
+    background: #fff;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 999;
+    transition: all 0.3s ease; /* Yumuşak geçiş */
+}
+
+.site-header.on-scroll {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 12px 0; /* Küçülme efekti */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Logo sola, diğerleri sağa */
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.logo img {
+    height: 50px;
+}
+
+.right-section {
+    display: flex;
+    align-items: center;
+    gap: 5px; /* Menü, buton ve telefon arası boşluk */
+}
+
+/* MENÜ */
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.main-nav ul li a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+    font-size: 15px;
+    transition: color 0.2s ease;
+}
+.main-nav ul li a:hover {
+    color: #d92323;
+}
+
+/* BUTON */
+.call-btn {
+    background: #141414;
+    color: #fff;
+    padding: 8px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 1px;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+.call-btn:hover {
+    background: #414141;
+}
+
+/* TELEFON */
+.phone-info {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+.phone-label {
+    font-size: 12px;
+    color: #555;
+    font-family: 'Inter', sans-serif;
+    font-weight: medium;
+    font-size: 13px;
+}
+.phone-number {
+    font-size: 15px;
+    font-weight: 600;
+    color: #000;
+}
+
+/* BURGER MENÜ */
+.menu-toggle {
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* OVERLAY */
+.overlay {
+    display: none;
+}
+.overlay.is-active {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+    z-index: 5;
+}
+
+/* MOBİL */
+@media (max-width: 768px) {
+    .top-bar{
+        display: none !important;
+    }
+    .site-header{
+        top: 0 !important;
+    }
+    .main-nav {
+        position: fixed;
+        top: 0;
+        right: -280px;
+        width: 280px;
+        height: 100vh;
+        background: linear-gradient(135deg, #ffffff, #f5f5f5);
+        padding: 40px 20px;
+        box-shadow: -4px 0 20px rgba(0, 0, 0, 0.15);
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 25px;
+        transition: right 0.35s ease-in-out;
+        z-index: 10;
+        border-left: 3px solid #262626; /* tema rengi dokunuş */
+    }
+   .main-nav ul {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        width: 100%;
+    }
+    .main-nav ul li a {
+        font-size: 18px;
+        font-weight: 500;
+        color: #333;
+        text-decoration: none;
+        font-family: 'Poppins', sans-serif;
+        position: relative;
+        padding-bottom: 5px;
+        transition: color 0.3s ease;
+    }
+     /* Hover efekti */
+    .main-nav ul li a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 0%;
+        height: 2px;
+        background-color: #262626;
+        transition: width 0.3s ease;
+    }
+    .main-nav ul li a:hover {
+        color: #262626;
+    }
+    .main-nav ul li a:hover::after {
+        width: 100%;
+    }
+
+    .main-nav.is-active {
+        right: 0;
+    }
+    .menu-toggle {
+        display: block;
+    }
+    /* Overlay blur efekti */
+    .overlay.is-active {
+        backdrop-filter: blur(3px);
+        background: rgba(0, 0, 0, 0.4);
+    }
+    .call-btn{
+        display: none;
+    }
+    .phone-info{
+        display: none;
+    }
+    .hero h1{
+        width: auto !important;
+    }
+    .hero p{
+        width: auto !important;
+    }
+    #markalar h2{
+        margin-bottom: 3rem;
+    }
+    .harita-konum{
+        width: 20rem;
+        height: 20rem !important;
+    }
+    .slashphone{
+        display: none;
+    }
+    #hakkimizda .sag-listeler{
+        text-align: center;
+    }
+     #hakkimizda .sag-listeler a{
+          display: block;
+  margin: auto;
+  width: fit-content;
+    }
+}

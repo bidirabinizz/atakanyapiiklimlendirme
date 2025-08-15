@@ -1,0 +1,45 @@
+/* Width 31rem ve 31.56rem sitenin responsivesini bozuyor bakılacak */
+
+
+
+/* HERO */
+.hero {
+    background: linear-gradient(to right, #F4F4F4 0%, #fff 90%);
+    padding: 100px 0;
+    
+}
+.hero h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #262626;
+    width: 31rem;
+    line-height: 140%;
+     font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+.hero p{
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    color: #606060; 
+    width: 31.56rem; 
+    font-size: 1.25rem;
+}
+
+#hero-btn-biziarayin{
+    border-radius: 0px;
+    background-color: #141414;
+    color: #FFFFFF;
+    height: 2.7rem;
+    width: 9rem;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    letter-spacing: 0.8px; /* Bizi arayın kelime arası boşluk 1remde olabilir*/
+}
+@media (max-width: 992px){
+    .resimgorunurluk{
+        display: none;
+    }
+}
